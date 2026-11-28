@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeRestriction", "TimeRestriction\TimeRestriction.csproj", "{64E2617A-7484-4B75-845D-320ABB4AFF15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64E2617A-7484-4B75-845D-320ABB4AFF15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64E2617A-7484-4B75-845D-320ABB4AFF15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64E2617A-7484-4B75-845D-320ABB4AFF15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64E2617A-7484-4B75-845D-320ABB4AFF15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4323CD7B-8D77-4632-A0C3-3A93CC104F16}
+	EndGlobalSection
+EndGlobal
